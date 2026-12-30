@@ -1,14 +1,14 @@
 {
   "id": "google-calendar",
   "name": "Google Agenda",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Copie les séjours dans un agenda Google.",
   "icon": "event",
   "group": "calendar-pricing",
   "surfaces": [],
   "requires": [],
   "guestflow": ">=3.18.0",
-  "sdk": "^2.93.0",
+  "sdk": "^2.102.0",
   "changelog": {
     "1.0.0": [
       "Première version publiée en paquet."
@@ -91,6 +91,10 @@
     "1.4.1": [
       "La liste des agendas s’affiche de nouveau, et « Tester la connexion » répond.",
       "Demande le SDK 2.93.0 de GuestFlow."
+    ],
+    "1.4.2": [
+      "L'interface du plugin est reconstruite avec des outils à jour ; rien ne change à l'écran.",
+      "Demande le SDK 2.102.0 de GuestFlow."
     ]
   }
 }
